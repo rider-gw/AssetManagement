@@ -1,0 +1,14 @@
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\bin\Debug\net9.0\MySQLInstaller.exe
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\bin\Debug\net9.0\MySQLInstaller.deps.json
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\bin\Debug\net9.0\MySQLInstaller.runtimeconfig.json
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\bin\Debug\net9.0\MySQLInstaller.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\bin\Debug\net9.0\MySQLInstaller.pdb
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.AssemblyInfoInputs.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.AssemblyInfo.cs
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.csproj.CoreCompileInputs.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\refint\MySQLInstaller.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.pdb
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\MySQLInstaller.genruntimeconfig.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLInstaller\obj\Debug\net9.0\ref\MySQLInstaller.dll

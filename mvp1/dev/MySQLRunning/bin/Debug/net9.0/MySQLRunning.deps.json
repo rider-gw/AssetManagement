@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "MySQLRunning/1.0.0": {
+        "runtime": {
+          "MySQLRunning.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "MySQLRunning/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

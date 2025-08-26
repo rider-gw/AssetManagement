@@ -1,0 +1,21 @@
+{
+  "ConnectionString": "server=localhost;port=3306;user=root;password=yourpassword;database=testdb;",
+  "Tables": [
+    {
+      "Name": "Users",
+      "Fields": [
+        { "Name": "Id", "Type": "INT PRIMARY KEY AUTO_INCREMENT" },
+        { "Name": "Username", "Type": "VARCHAR(50)" },
+        { "Name": "Email", "Type": "VARCHAR(100)" }
+      ]
+    },
+    {
+      "Name": "Products",
+      "Fields": [
+        { "Name": "ProductId", "Type": "INT PRIMARY KEY AUTO_INCREMENT" },
+        { "Name": "ProductName", "Type": "VARCHAR(100)" },
+        { "Name": "Price", "Type": "DECIMAL(10,2)" }
+      ]
+    }
+  ]
+}

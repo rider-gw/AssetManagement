@@ -1,0 +1,14 @@
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\bin\Debug\net9.0\MySQLRunning.exe
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\bin\Debug\net9.0\MySQLRunning.deps.json
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\bin\Debug\net9.0\MySQLRunning.runtimeconfig.json
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\bin\Debug\net9.0\MySQLRunning.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\bin\Debug\net9.0\MySQLRunning.pdb
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.GeneratedMSBuildEditorConfig.editorconfig
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.AssemblyInfoInputs.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.AssemblyInfo.cs
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.csproj.CoreCompileInputs.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\refint\MySQLRunning.dll
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.pdb
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\MySQLRunning.genruntimeconfig.cache
+C:\Programming\Asset Management\mvp1\dev\MySQLRunning\obj\Debug\net9.0\ref\MySQLRunning.dll
